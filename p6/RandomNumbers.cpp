@@ -1,0 +1,10 @@
+#include <iostream>
+#include <cstdlib>
+using namespace std;
+int main()
+{
+    srand(time(0));
+    int number = rand() % 10;
+    cout << number;
+    return 0;
+}
